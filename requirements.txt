@@ -7,9 +7,8 @@ itsdangerous>=2.2
 groq>=0.11
 langchain-community>=0.3
 langchain-text-splitters>=0.3
-sentence-transformers>=3.0
-chromadb>=0.5
 pypdf>=5.0
 psycopg[binary]>=3.2.0
 pgvector
 supabase
+fastembed==0.10.0

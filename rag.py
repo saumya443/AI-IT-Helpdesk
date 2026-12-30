@@ -6,12 +6,12 @@ from typing import Any
 
 import database
 from dotenv import load_dotenv
+from fastembed import TextEmbedding
 from pgvector import Vector
 from pgvector.psycopg import register_vector
 from langchain_community.document_loaders.pdf import PyPDFLoader
 from langchain_core.documents import Document
 from langchain_text_splitters import RecursiveCharacterTextSplitter
-from sentence_transformers import SentenceTransformer
 
 
 BASE_DIR = Path(__file__).resolve().parent
@@ -68,16 +68,20 @@ class EmbeddingManager:
 
     def __init__(
         self,
-        model_name: str = "all-MiniLM-L6-v2",
+        model_name: str = "sentence-transformers/all-MiniLM-L6-v2",
     ) -> None:
         self.model_name = model_name
-        self.model = SentenceTransformer(model_name)
+        self.embedding_dimension = EMBEDDING_DIMENSION
+
+        self.model = TextEmbedding(
+            model_name=model_name,
+            threads=1,
+        )
 
     def generate_embeddings(self, texts: list[str]) -> Any:
-        return self.model.encode(
-            texts,
-            show_progress_bar=False,
-        )
+        embeddings = list(self.model.embed(texts))
+
+        return embeddings
 
 
 def _clean_metadata(metadata: dict[str, Any]) -> dict[str, Any]:
@@ -324,10 +328,7 @@ class RAGPipeline:
         self.embedding_manager = EmbeddingManager()
         self.vector_store = VectorStoreManager()
 
-        dimension = (
-            self.embedding_manager.model
-            .get_sentence_embedding_dimension()
-        )
+        dimension = self.embedding_manager.embedding_dimension
 
         if dimension != EMBEDDING_DIMENSION:
             raise RuntimeError(
