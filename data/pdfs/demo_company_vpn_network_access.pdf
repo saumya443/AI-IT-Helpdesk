@@ -1,0 +1,66 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 2199 >>
+stream
+BT /F1 10 Tf 48 756 Td 14 TL
+(SAMPLE DEMO DOCUMENT - NOT COMPANY POLICY) Tj T*
+(Company VPN and Network Access Guide) Tj T*
+(Purpose: Safe first checks for an approved company VPN client. Use the organization) Tj T*
+(supplied client and connection profile.) Tj T*
+(COMMON SYMPTOMS AND MESSAGES) Tj T*
+(Authentication failed: sign-in, account status, multi-factor approval, or device) Tj T*
+(eligibility issue.) Tj T*
+(Connection timed out: internet, service availability, or network path issue.) Tj T*
+(Connected but internal resource unavailable: access permission, DNS, route, or service) Tj T*
+(issue.) Tj T*
+(Certificate or trust warning: possible profile or device problem; do not bypass it.) Tj T*
+(SAFE TROUBLESHOOTING) Tj T*
+(1. Confirm ordinary internet access works before opening the VPN client. If Wi-Fi is) Tj T*
+(down, resolve that first.) Tj T*
+(2. Use only the approved VPN application and saved organization profile. Check the) Tj T*
+(displayed profile name without changing server addresses.) Tj T*
+(3. Disconnect a stale session once, wait ten seconds, then reconnect. Complete) Tj T*
+(multi-factor approval only when you initiated the sign-in.) Tj T*
+(4. Check the device date and time are set automatically. Incorrect time can cause) Tj T*
+(authentication and certificate failures.) Tj T*
+(5. Restart the approved client and then the device. Apply client updates only from the) Tj T*
+(organization software portal.) Tj T*
+(6. If authentication fails, stop repeated attempts and use the approved password reset) Tj T*
+(or account support channel.) Tj T*
+(7. If VPN says connected but one internal service fails, note its name and exact error.) Tj T*
+(Do not change routes, DNS, firewall, or access controls.) Tj T*
+(8. If a certificate, publisher, or trust warning appears, cancel the connection and) Tj T*
+(contact IT. Never disable certificate validation or endpoint protection.) Tj T*
+(Do not share passwords or multi-factor codes, install third-party VPN software, or use) Tj T*
+(an unapproved public proxy.) Tj T*
+(ESCALATE TO IT with client version, device name, profile name, connection time, exact) Tj T*
+(error text, and whether ordinary internet access works.) Tj T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000002498 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2568
+%%EOF

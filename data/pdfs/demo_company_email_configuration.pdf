@@ -1,0 +1,69 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 2383 >>
+stream
+BT /F1 10 Tf 48 756 Td 14 TL
+(SAMPLE DEMO DOCUMENT - NOT COMPANY POLICY) Tj T*
+(Company Email Configuration and Troubleshooting Guide) Tj T*
+(Purpose: General checks for an organization-managed email account. Use only mail) Tj T*
+(settings supplied by your IT team; this sample intentionally contains no real server) Tj T*
+(names.) Tj T*
+(COMMON SYMPTOMS AND MESSAGES) Tj T*
+(Password or authentication failed: expired credentials, account lock, or multi-factor) Tj T*
+(sign-in issue.) Tj T*
+(Not syncing or staying offline: network interruption, offline mode, application profile,) Tj T*
+(or service availability.) Tj T*
+(Mailbox full or quota exceeded: storage limit; follow approved retention guidance.) Tj T*
+(Cannot verify server or certificate: configuration or certificate problem; do not bypass) Tj T*
+(the warning.) Tj T*
+(SAFE TROUBLESHOOTING) Tj T*
+(1. Check the organization status notice and confirm the device has working internet) Tj T*
+(access.) Tj T*
+(2. Sign in through the organization approved webmail address. If webmail also fails,) Tj T*
+(record the error and contact IT rather than repeatedly guessing passwords.) Tj T*
+(3. Confirm the mail application is online and not paused. Trigger one normal sync and) Tj T*
+(wait a few minutes.) Tj T*
+(4. Restart the mail application and device. Install updates only through the approved) Tj T*
+(software or operating-system update channel.) Tj T*
+(5. If only one device is affected, ask IT for the approved account reconfiguration) Tj T*
+(steps. Do not delete a profile if local-only messages may be lost.) Tj T*
+(6. If multi-factor authentication is requested, complete it only in the trusted) Tj T*
+(organization sign-in flow. Never approve an unexpected prompt.) Tj T*
+(7. For quota messages, use the approved mailbox cleanup process. Do not forward company) Tj T*
+(mail to a personal account.) Tj T*
+(8. If a certificate warning appears, stop and report the exact text. Never accept an) Tj T*
+(unknown certificate or disable certificate checks.) Tj T*
+(This demo guide does not specify mail hosts, ports, encryption values, or company) Tj T*
+(policy. Obtain those settings from the administrator.) Tj T*
+(ESCALATE TO IT with the mail application, device, approximate failure time, whether) Tj T*
+(webmail works, and exact error message. Never send passwords, recovery codes, or message) Tj T*
+(contents.) Tj T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000002682 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2752
+%%EOF

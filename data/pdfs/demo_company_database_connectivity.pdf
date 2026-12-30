@@ -1,0 +1,70 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 2553 >>
+stream
+BT /F1 10 Tf 48 756 Td 14 TL
+(SAMPLE DEMO DOCUMENT - NOT COMPANY POLICY) Tj T*
+(Company Database Connectivity Troubleshooting Guide) Tj T*
+(Purpose: Safe diagnostic checks for approved business applications that connect to a) Tj T*
+(company database. This document contains no real hostnames, ports, or credentials.) Tj T*
+(COMMON SYMPTOMS AND MESSAGES) Tj T*
+(Connection timed out: network path, VPN, firewall policy, service load, or unavailable) Tj T*
+(endpoint.) Tj T*
+(Connection refused: service not listening, endpoint unavailable, or incorrect approved) Tj T*
+(connection profile.) Tj T*
+(Name resolution failed: hostname or organization DNS/VPN issue.) Tj T*
+(Authentication failed: expired or incorrect secret, account state, or insufficient) Tj T*
+(database permission.) Tj T*
+(TLS or certificate error: trust, certificate expiry, or profile mismatch; never bypass) Tj T*
+(validation.) Tj T*
+(SAFE TROUBLESHOOTING) Tj T*
+(1. Record the business application, time, action, and full error code. Remove any) Tj T*
+(passwords, tokens, personal records, or query results before sharing.) Tj T*
+(2. Confirm the approved company VPN is connected if the application requires it, and) Tj T*
+(verify another approved internal application is reachable.) Tj T*
+(3. Check the internal service-status notice. If other users report the same failure,) Tj T*
+(contact IT rather than changing the client.) Tj T*
+(4. Compare the configured connection profile with the current administrator-provided) Tj T*
+(instructions. Do not guess or scan hostnames or ports.) Tj T*
+(5. For a name-resolution error, reconnect to the required network and retry once. Do not) Tj T*
+(edit hosts files or substitute public DNS.) Tj T*
+(6. For timeout or refused errors, record whether the failure is immediate or delayed and) Tj T*
+(whether it affects one app or multiple approved apps.) Tj T*
+(7. For authentication failures, use the approved secret-management or account-reset) Tj T*
+(process. Never paste database credentials into chat or tickets.) Tj T*
+(8. For certificate errors, stop and contact IT with the certificate message. Do not) Tj T*
+(disable TLS, accept an unknown certificate, or weaken encryption.) Tj T*
+(9. Do not open firewall rules, install database tools from unknown sources, export data,) Tj T*
+(or run unapproved diagnostic queries.) Tj T*
+(ESCALATE TO IT with application name/version, non-sensitive error text, time, VPN state,) Tj T*
+(and the approved environment name. Share credentials only through the designated secure) Tj T*
+(channel.) Tj T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000002852 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2922
+%%EOF

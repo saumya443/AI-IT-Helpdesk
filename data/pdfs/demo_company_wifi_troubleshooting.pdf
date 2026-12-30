@@ -1,0 +1,65 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 2226 >>
+stream
+BT /F1 10 Tf 48 756 Td 14 TL
+(SAMPLE DEMO DOCUMENT - NOT COMPANY POLICY) Tj T*
+(Company Wi-Fi Troubleshooting Guide) Tj T*
+(Purpose: Safe first checks for a managed employee laptop. Follow your organization) Tj T*
+(approved network and security instructions whenever they differ.) Tj T*
+(COMMON SYMPTOMS AND MESSAGES) Tj T*
+(Cannot connect to this network: saved profile, password, signal, or access point issue.) Tj T*
+(Connected, no internet: local wireless is connected but upstream service, VPN, DNS, or) Tj T*
+(internet access may be unavailable.) Tj T*
+(Incorrect password or authentication failed: account, keyboard layout, or managed access) Tj T*
+(issue.) Tj T*
+(SAFE TROUBLESHOOTING) Tj T*
+(1. Confirm Wi-Fi is enabled and Airplane mode is off. Move closer to the normal work) Tj T*
+(area access point.) Tj T*
+(2. Check whether another approved device is affected. If several devices fail, record) Tj T*
+(the time and location and contact IT; do not reset shared network equipment.) Tj T*
+(3. Turn Wi-Fi off for ten seconds, turn it on, and reconnect to the organization network) Tj T*
+(using the approved sign-in method.) Tj T*
+(4. Re-enter the password only in the trusted operating-system network prompt. Check) Tj T*
+(keyboard layout and Caps Lock. Never send passwords to support staff.) Tj T*
+(5. If the profile appears stale, use the operating system option to forget only the) Tj T*
+(organization Wi-Fi profile, then reconnect using current approved instructions.) Tj T*
+(6. Restart the laptop once if work is saved. Recheck the connection before changing any) Tj T*
+(network settings.) Tj T*
+(7. If connected but pages do not load, test an approved internal site and a public site.) Tj T*
+(Note whether only one service or all services fail.) Tj T*
+(8. If the issue began after a move, outage, or password change, include that detail in) Tj T*
+(the support request.) Tj T*
+(DO NOT disable endpoint protection, install unknown network tools, share a Wi-Fi) Tj T*
+(password, or change router/access-point settings.) Tj T*
+(ESCALATE TO IT with the device name, operating system, approximate location, time, exact) Tj T*
+(error text, and whether other devices are affected. Do not include credentials.) Tj T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000002525 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2595
+%%EOF

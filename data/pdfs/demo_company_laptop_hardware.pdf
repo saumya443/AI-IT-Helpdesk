@@ -1,0 +1,63 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 2089 >>
+stream
+BT /F1 10 Tf 48 756 Td 14 TL
+(SAMPLE DEMO DOCUMENT - NOT COMPANY POLICY) Tj T*
+(Company Laptop and Hardware Troubleshooting Guide) Tj T*
+(Purpose: Basic safe checks for a managed work laptop and approved peripherals.) Tj T*
+(COMMON SYMPTOMS AND MESSAGES) Tj T*
+(No power or charging light: outlet, adapter, dock, battery, or hardware fault.) Tj T*
+(Black screen or external display not detected: display mode, cable, dock, or graphics) Tj T*
+(state.) Tj T*
+(Overheating or loud fan: obstructed ventilation, heavy workload, or hardware issue.) Tj T*
+(USB device not recognized: cable, port, device compatibility, or driver issue.) Tj T*
+(SAFE TROUBLESHOOTING) Tj T*
+(1. Save work when possible. Check that the power adapter is firmly connected to the) Tj T*
+(laptop and a known working outlet.) Tj T*
+(2. Disconnect nonessential peripherals and docks, wait ten seconds, then start the) Tj T*
+(laptop with its normal power button.) Tj T*
+(3. For a blank display, raise screen brightness and use the operating-system display) Tj T*
+(switch once. Connect only an approved display and cable.) Tj T*
+(4. If the system is unresponsive, wait one minute. Use the normal restart option when) Tj T*
+(available; hold the power button only as a last resort because unsaved work can be lost.) Tj T*
+(5. Place the laptop on a hard surface with vents clear. Let it cool. Do not use it on) Tj T*
+(bedding or block airflow.) Tj T*
+(6. Reconnect one peripheral at a time. Try another approved port or cable and note which) Tj T*
+(device causes the issue.) Tj T*
+(7. After restart, check the normal system update panel. Do not install drivers from) Tj T*
+(unofficial websites or disable security software.) Tj T*
+(8. If there is a burning smell, liquid spill, swollen battery, sparks, or unusual heat,) Tj T*
+(unplug power if safe, stop using the device, and contact IT immediately. Do not open the) Tj T*
+(case.) Tj T*
+(ESCALATE TO IT with the asset label, model, operating system, symptoms, recent changes,) Tj T*
+(exact message, and steps already tried. Do not include passwords or private files.) Tj T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000002388 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2458
+%%EOF

@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Knowledge-grounded AI support that helps employees troubleshoot IT issues and connect with their helpdesk.">
+  <title>AI IT Helpdesk Assistant</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="landing-page">
+  <header class="landing-header">
+    <div class="landing-shell landing-nav">
+      <a class="landing-brand" href="#home" aria-label="AI IT Helpdesk Assistant home">
+        <span class="brand-mark">IT</span>
+        <span>AI IT Helpdesk <span class="brand-light">Assistant</span></span>
+      </a>
+      <nav class="landing-links" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#features">Features</a>
+        <a href="#demo">Demo</a>
+      </nav>
+      <div class="landing-actions">
+        <a class="landing-login" href="/login">Login</a>
+        <a class="button primary landing-cta" href="/register">Get Started</a>
+      </div>
+      <details class="landing-mobile-menu">
+        <summary aria-label="Open navigation menu">Menu</summary>
+        <nav aria-label="Mobile navigation">
+          <a href="#home">Home</a>
+          <a href="#how-it-works">How It Works</a>
+          <a href="#features">Features</a>
+          <a href="#demo">Demo</a>
+          <a href="/login">Employee Login</a>
+          <a href="/register">Get Started</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="landing-hero">
+      <div class="landing-shell hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow hero-eyebrow"><span class="eyebrow-dot"></span> IT SUPPORT, MADE SIMPLE</span>
+          <h1>Less waiting.<br><span>More getting back to work.</span></h1>
+          <p class="hero-description">Get clear, step-by-step help for everyday IT issues. The assistant searches your organization's support guides and helps you find the right next step.</p>
+          <div class="hero-buttons">
+            <a class="button primary hero-button" href="/login">Employee Login <span aria-hidden="true">→</span></a>
+            <a class="button secondary hero-button" href="/register">Get Started</a>
+          </div>
+          <div class="hero-trust">
+            <span class="trust-item"><span class="trust-check">✓</span> Answers grounded in IT guides</span>
+            <span class="trust-item"><span class="trust-check">✓</span> Tickets only with your confirmation</span>
+          </div>
+        </div>
+
+        <aside class="hero-product-card" aria-label="Illustrative helpdesk dashboard preview">
+          <div class="product-window-bar">
+            <div class="window-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+            <span class="preview-label">PRODUCT PREVIEW</span>
+            <span class="product-status"><i></i> Helpdesk</span>
+          </div>
+          <div class="product-content">
+            <div class="preview-sidebar">
+              <span class="preview-logo">IT</span>
+              <span class="preview-side-line selected"></span>
+              <span class="preview-side-line"></span>
+              <span class="preview-side-line short"></span>
+            </div>
+            <div class="preview-main">
+              <div class="preview-greeting">
+                <span class="preview-kicker">EMPLOYEE SUPPORT</span>
+                <strong>How can we help?</strong>
+              </div>
+              <div class="preview-message employee">
+                <span>You</span>
+                <p>My Wi-Fi isn't connecting.</p>
+              </div>
+              <div class="preview-message assistant">
+                <span><i class="assistant-dot"></i> IT Assistant</span>
+                <p>I'll look for the best-matching troubleshooting steps.</p>
+                <div class="preview-source">Company Wi-Fi guide <span>· p. 1</span></div>
+                <div class="preview-answer">
+                  <b>Try these safe first steps:</b>
+                  <span><i>1</i> Check Wi-Fi is on and Airplane mode is off.</span>
+                  <span><i>2</i> Check whether other devices are affected.</span>
+                </div>
+              </div>
+              <div class="preview-input"><span>Describe your IT issue…</span><b aria-hidden="true">↑</b></div>
+            </div>
+          </div>
+          <div class="preview-caption"><span class="caption-spark">✳</span> A helpful starting point, based on your support guides.</div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="how-it-works" class="landing-section workflow-section">
+      <div class="landing-shell">
+        <div class="section-heading">
+          <span class="eyebrow">A CLEAR PATH TO A SOLUTION</span>
+          <h2>How it works</h2>
+          <p>From the first question to the right follow-up, each step has a purpose.</p>
+        </div>
+        <div class="workflow-grid">
+          <article class="workflow-step">
+            <span class="step-number">01</span><span class="step-icon">?</span>
+            <h3>Ask a question</h3><p>Describe the IT issue in everyday language.</p>
+          </article>
+          <article class="workflow-step">
+            <span class="step-number">02</span><span class="step-icon">⌕</span>
+            <h3>Find useful guidance</h3><p>RAG searches the organization's indexed support documents.</p>
+          </article>
+          <article class="workflow-step">
+            <span class="step-number">03</span><span class="step-icon">✳</span>
+            <h3>Get an AI answer</h3><p>Groq AI uses the retrieved context to explain relevant next steps.</p>
+          </article>
+          <article class="workflow-step">
+            <span class="step-number">04</span><span class="step-icon">＋</span>
+            <h3>Choose ticket follow-up</h3><p>If more help is needed, the employee can confirm ticket creation.</p>
+          </article>
+          <article class="workflow-step">
+            <span class="step-number">05</span><span class="step-icon">✓</span>
+            <h3>IT reviews the request</h3><p>An admin reviews the ticket and updates its status for the employee.</p>
+          </article>
+        </div>
+        <p class="workflow-note">The assistant can only answer from available guidance. IT follow-up happens through the helpdesk team's process.</p>
+      </div>
+    </section>
+
+    <section id="features" class="landing-section feature-section">
+      <div class="landing-shell">
+        <div class="section-heading">
+          <span class="eyebrow">BUILT FOR EVERYDAY SUPPORT</span>
+          <h2>Helpful tools, without the extra complexity</h2>
+          <p>One simple workspace for employee self-service and IT administration.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card"><span class="feature-icon">✳</span><h3>AI-powered assistance</h3><p>Ask naturally and get a clear response to common IT questions.</p></article>
+          <article class="feature-card"><span class="feature-icon">⌕</span><h3>Document-grounded answers</h3><p>RAG retrieves relevant context from the IT documents admins provide.</p></article>
+          <article class="feature-card"><span class="feature-icon">↗</span><h3>Practical troubleshooting</h3><p>Get useful steps and source information where available.</p></article>
+          <article class="feature-card"><span class="feature-icon">＋</span><h3>Employee-confirmed tickets</h3><p>Create a support request only after choosing to confirm the offer.</p></article>
+          <article class="feature-card"><span class="feature-icon">◷</span><h3>Personal chat history</h3><p>Employees can revisit their own recent conversations and tickets.</p></article>
+          <article class="feature-card"><span class="feature-icon">▤</span><h3>Admin document management</h3><p>Admins can upload, replace, and remove PDF knowledge-base guides.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="demo" class="landing-section demo-section">
+      <div class="landing-shell demo-grid">
+        <div class="demo-copy">
+          <span class="eyebrow">A LOOK INSIDE</span>
+          <h2>Support that starts with a useful answer.</h2>
+          <p>Here is an illustrative example of how a question might be handled using an indexed Wi-Fi troubleshooting guide.</p>
+          <div class="demo-disclaimer"><span>i</span><p><strong>Sample preview only.</strong> This is illustrative content, not a live AI response or a promise about your company's policies.</p></div>
+        </div>
+        <div class="demo-chat-card">
+          <div class="demo-chat-heading"><span class="assistant-avatar">IT</span><div><strong>Example conversation</strong><small>Illustrative preview</small></div><span class="sample-badge">SAMPLE</span></div>
+          <div class="demo-chat-body">
+            <div class="demo-bubble employee-bubble"><span>Employee</span><p>My company Wi-Fi is not connecting.</p></div>
+            <div class="demo-bubble assistant-bubble"><span>AI Assistant · sample</span><p>I can help you troubleshoot this. Let me check the company Wi-Fi guide.</p><div class="demo-guide-tag">Company Wi-Fi guide · sample document</div></div>
+            <div class="demo-bubble assistant-bubble answer-bubble"><span>Suggested first checks</span><p>Confirm Wi-Fi is enabled and Airplane mode is off. If multiple devices are affected, note the time and location and contact IT.</p><div class="demo-ticket-prompt">If the issue remains unresolved, would you like to request IT support?</div><div class="preview-ticket-buttons"><span>Create ticket</span><span>Not now</span></div></div>
+          </div>
+          <div class="demo-chat-foot">Sample UI preview · ticket action requires employee confirmation</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="landing-cta-section">
+      <div class="landing-shell landing-cta-content">
+        <div><span class="eyebrow">READY WHEN YOU NEED IT</span><h2>Make IT support easier to start.</h2><p>Sign in to ask a question or create an employee account to get started.</p></div>
+        <div class="landing-cta-buttons"><a class="button button-light" href="/login">Employee Login</a><a class="button button-outline-light" href="/register">Register</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="landing-footer">
+    <div class="landing-shell"><a class="landing-brand" href="#home"><span class="brand-mark small">IT</span><span>AI IT Helpdesk Assistant</span></a><p>Knowledge-grounded support for everyday IT questions.</p></div>
+  </footer>
+</body>
+</html>

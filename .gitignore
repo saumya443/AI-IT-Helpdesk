@@ -1,0 +1,32 @@
+.env
+__pycache__/
+*.py[cod]
+*.db
+data/pdfs/*
+!data/pdfs/.gitkeep
+!data/pdfs/demo_*.pdf
+data/vector_store/*
+!data/vector_store/.gitkeep
+data/.session_secret
+.venv/
+venv/
+
+# Additional secrets
+.env.*
+!.env.example
+.session_secret
+
+# Python and test cache
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Other database formats
+*.sqlite
+*.sqlite3
+
+# Logs and system files
+*.log
+.DS_Store
+Thumbs.db

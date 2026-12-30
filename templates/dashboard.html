@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Helpdesk | Dashboard</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="dashboard-page" data-role="{{ user.role }}">
+  <div class="app-shell">
+    <aside id="sidebar" class="sidebar">
+      <a class="sidebar-brand" href="/dashboard">
+        <span class="brand-mark small">IT</span>
+        <span>Northstar<span class="brand-light"> · Helpdesk</span></span>
+      </a>
+      <p class="sidebar-label">WORKSPACE</p>
+      <nav class="sidebar-nav" aria-label="Main navigation">
+        {% if user.role == "employee" %}
+        <a class="nav-link active" href="#chat" data-section="employee-chat-view"><span class="nav-icon">✳</span>Ask IT</a>
+        <a class="nav-link" href="#my-tickets-panel" data-section="employee-tickets-view"><span class="nav-icon">▤</span>My tickets</a>
+        <a class="nav-link" href="#history-panel" data-section="employee-chat-view"><span class="nav-icon">◷</span>Chat history</a>
+        {% else %}
+        <a class="nav-link active" href="#knowledge-panel" data-section="admin-knowledge-view"><span class="nav-icon">▧</span>Knowledge base</a>
+        <a class="nav-link" href="#admin-tickets-panel" data-section="admin-tickets-view"><span class="nav-icon">▤</span>Support tickets</a>
+        {% endif %}
+      </nav>
+      <div class="sidebar-footer">
+        <div class="sidebar-footer-icon">?</div>
+        <div><strong>Need a person?</strong><span>Ask the IT team for help.</span></div>
+      </div>
+    </aside>
+    <div class="main-area">
+      <header class="topbar">
+        <button id="mobile-menu" class="icon-button mobile-menu" type="button" aria-label="Toggle navigation">☰</button>
+        <div class="topbar-label">{% if user.role == "admin" %}Workspace / Administration{% else %}Workspace / Employee support{% endif %}</div>
+        <div class="account">
+          <span class="account-avatar">{{ user.name[:1]|upper }}</span>
+          <span class="account-name">{{ user.name }}</span>
+          <span class="role-badge">{{ user.role }}</span>
+          <button id="logout-button" class="button quiet" type="button">Log out</button>
+        </div>
+      </header>
+      <main class="layout">
+        <section id="employee-view" class="employee-view" {% if user.role != "employee" %}hidden{% endif %}>
+          <div id="employee-chat-view" class="dashboard-section">
+          <div class="welcome-row">
+            <div>
+              <p class="eyebrow">EMPLOYEE SUPPORT</p>
+              <h1>How can we help today?</h1>
+              <p class="muted">Ask a question and get steps based on the IT knowledge base.</p>
+            </div>
+            <div class="secure-note"><span class="secure-check">✓</span>Private to your account</div>
+          </div>
+          <div class="employee-grid">
+            <section id="chat" class="panel chat-panel">
+              <div class="panel-heading chat-heading">
+                <div class="assistant-identity"><span class="assistant-avatar">IT</span><div><h2>IT support assistant</h2><p class="muted">Knowledge-grounded troubleshooting</p></div></div>
+                <span class="online-dot">Ready</span>
+              </div>
+              <div id="chat-messages" class="chat-messages" aria-live="polite">
+                <div class="message assistant-message"><div class="message-label">IT Assistant <span>· now</span></div><div class="message-bubble">Hello, {{ user.name.split(' ')[0]|e }}. Tell me what's happening and I'll look for the best-matching troubleshooting steps.</div></div>
+              </div>
+              <div id="ticket-confirmation" class="ticket-confirmation" hidden>
+                <p>I couldn't resolve this issue completely. Would you like me to create an IT support ticket?</p>
+                <div class="button-row">
+                  <button id="confirm-ticket" class="button primary" type="button">Create ticket</button>
+                  <button id="decline-ticket" class="button secondary" type="button">No thanks</button>
+                </div>
+              </div>
+              <form id="chat-form" class="chat-form">
+                <label class="sr-only" for="chat-input">Your question</label>
+                <textarea id="chat-input" rows="2" maxlength="4000" placeholder="Describe your IT issue…" required></textarea>
+                <button id="send-button" class="button primary send-button" type="submit"><span>Send</span><span aria-hidden="true">↑</span></button>
+              </form>
+              <p class="privacy-note">For your safety, never share passwords, verification codes, or sensitive customer data.</p>
+            </section>
+            <aside class="side-column">
+              <section id="history-panel" class="panel history-panel">
+                <div class="panel-heading"><div><h2>Recent conversations</h2><p class="muted">Your latest messages</p></div></div>
+                <div id="chat-history" class="list-container"><p class="empty-state">Loading your history…</p></div>
+              </section>
+            </aside>
+          </div>
+          </div>
+          <section id="employee-tickets-view" class="dashboard-section" hidden>
+            <div class="welcome-row">
+              <div><p class="eyebrow">EMPLOYEE SUPPORT</p><h1>My support tickets</h1><p class="muted">Track the status of your requests to the IT team.</p></div>
+            </div>
+            <section id="my-tickets-panel" class="panel">
+              <div class="panel-heading"><div><h2>My tickets</h2><p class="muted">Only you can see your support requests</p></div><button id="refresh-tickets" class="icon-button" type="button" aria-label="Refresh tickets">↻</button></div>
+              <div id="my-tickets" class="list-container"><p class="empty-state">Loading your tickets…</p></div>
+            </section>
+          </section>
+        </section>
+
+        <section id="admin-view" class="admin-view" {% if user.role != "admin" %}hidden{% endif %}>
+          <div class="welcome-row">
+            <div><p class="eyebrow">ADMINISTRATION</p><h1>Helpdesk operations</h1><p class="muted">Keep troubleshooting guidance current and support requests moving.</p></div>
+            <span class="admin-badge">ADMIN WORKSPACE</span>
+          </div>
+          <div id="admin-knowledge-view" class="dashboard-section">
+            <section id="knowledge-panel" class="panel">
+              <div class="panel-heading"><div><h2>Knowledge base</h2><p class="muted">Add or maintain indexed PDF guides</p></div><span class="panel-count" id="document-count">—</span></div>
+              <form id="upload-form" class="upload-form">
+                <label id="file-picker" class="file-picker" for="pdf-file">
+                  <span class="file-icon">PDF</span>
+                  <span><strong id="selected-file-name">Choose a troubleshooting guide</strong><small>PDF · Up to 20 MB · Indexed for employee search</small></span>
+                </label>
+                <input id="pdf-file" type="file" accept=".pdf,application/pdf" required>
+                <button id="upload-button" class="button primary" type="submit">Upload and index</button>
+              </form>
+              <p id="upload-message" class="form-message" role="status"></p>
+              <div class="section-divider"></div>
+              <div class="subheading-row"><h3 class="subheading">Documents</h3><span class="muted tiny">Sample guides are labeled</span></div>
+              <div id="document-list" class="document-list"><p class="empty-state">Loading documents…</p></div>
+            </section>
+          </div>
+          <div id="admin-tickets-view" class="dashboard-section" hidden>
+            <section id="admin-tickets-panel" class="panel ticket-admin-panel">
+              <div class="panel-heading"><div><h2>Support tickets</h2><p class="muted">Employee requests and status</p></div><button id="refresh-admin-tickets" class="icon-button" type="button" aria-label="Refresh tickets">↻</button></div>
+              <div id="admin-tickets" class="table-wrap"><p class="empty-state">Loading tickets…</p></div>
+            </section>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+  <div id="toast-region" class="toast-region" aria-live="polite"></div>
+  <script src="/static/script.js" defer></script>
+</body>
+</html>
