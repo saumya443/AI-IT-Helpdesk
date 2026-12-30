@@ -1,4 +1,7 @@
 # AI IT Helpdesk Assistant 🤖
+## Live Demo
+
+[**AI-IT-Helpdesk – Open Live Website**](https://ai-it-helpdesk-gnry.onrender.com)
 
 An AI-powered IT Helpdesk Assistant that helps employees resolve technical issues using Retrieval-Augmented Generation (RAG) and Agentic AI.
 
